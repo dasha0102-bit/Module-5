@@ -1,9 +1,4 @@
 # Hierarchical Inheritance in Python
-        self.age = int(input("Enter age: "))
-
-
-class Employee(Details):
-    def getEmployeeDetails(self):
         self.getName()
         self.getAge()
         self.employee_id = input("Enter employee ID: ")
